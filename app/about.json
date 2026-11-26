@@ -1,0 +1,5 @@
+{
+ "team": ["[add team member names in app/about.json]"],
+ "course": "[add course name and code in app/about.json]",
+ "institution": "[add institution in app/about.json]"
+}

@@ -1,0 +1,127 @@
+{
+ "grid": [
+  {
+   "pca": "none",
+   "states": 3,
+   "val_top1": 0.6364,
+   "val_macro_f1": 0.5594,
+   "fit_seconds": 22.3,
+   "pca_explained_variance": 1.0,
+   "hmms_converged": "50/50"
+  },
+  {
+   "pca": "none",
+   "states": 5,
+   "val_top1": 0.7403,
+   "val_macro_f1": 0.6768,
+   "fit_seconds": 23.1,
+   "pca_explained_variance": 1.0,
+   "hmms_converged": "50/50"
+  },
+  {
+   "pca": "none",
+   "states": 8,
+   "val_top1": 0.7922,
+   "val_macro_f1": 0.782,
+   "fit_seconds": 15.5,
+   "pca_explained_variance": 1.0,
+   "hmms_converged": "50/50"
+  },
+  {
+   "pca": 20,
+   "states": 3,
+   "val_top1": 0.7922,
+   "val_macro_f1": 0.7648,
+   "fit_seconds": 7.3,
+   "pca_explained_variance": 0.9857,
+   "hmms_converged": "50/50"
+  },
+  {
+   "pca": 20,
+   "states": 5,
+   "val_top1": 0.7792,
+   "val_macro_f1": 0.7614,
+   "fit_seconds": 7.7,
+   "pca_explained_variance": 0.9857,
+   "hmms_converged": "50/50"
+  },
+  {
+   "pca": 20,
+   "states": 8,
+   "val_top1": 0.8182,
+   "val_macro_f1": 0.7753,
+   "fit_seconds": 10.6,
+   "pca_explained_variance": 0.9857,
+   "hmms_converged": "50/50"
+  },
+  {
+   "pca": 30,
+   "states": 3,
+   "val_top1": 0.8312,
+   "val_macro_f1": 0.8427,
+   "fit_seconds": 7.1,
+   "pca_explained_variance": 0.9954,
+   "hmms_converged": "50/50"
+  },
+  {
+   "pca": 30,
+   "states": 5,
+   "val_top1": 0.8701,
+   "val_macro_f1": 0.8453,
+   "fit_seconds": 9.0,
+   "pca_explained_variance": 0.9954,
+   "hmms_converged": "50/50"
+  },
+  {
+   "pca": 30,
+   "states": 8,
+   "val_top1": 0.8571,
+   "val_macro_f1": 0.8693,
+   "fit_seconds": 14.3,
+   "pca_explained_variance": 0.9954,
+   "hmms_converged": "50/50"
+  },
+  {
+   "pca": 40,
+   "states": 3,
+   "val_top1": 0.8052,
+   "val_macro_f1": 0.7827,
+   "fit_seconds": 8.5,
+   "pca_explained_variance": 0.9982,
+   "hmms_converged": "50/50"
+  },
+  {
+   "pca": 40,
+   "states": 5,
+   "val_top1": 0.8442,
+   "val_macro_f1": 0.8381,
+   "fit_seconds": 10.2,
+   "pca_explained_variance": 0.9982,
+   "hmms_converged": "50/50"
+  },
+  {
+   "pca": 40,
+   "states": 8,
+   "val_top1": 0.8831,
+   "val_macro_f1": 0.8993,
+   "fit_seconds": 14.2,
+   "pca_explained_variance": 0.9982,
+   "hmms_converged": "50/50"
+  }
+ ],
+ "selected": {
+  "pca": 40,
+  "states": 8,
+  "val_top1": 0.8831,
+  "val_macro_f1": 0.8993,
+  "fit_seconds": 14.2,
+  "pca_explained_variance": 0.9982,
+  "hmms_converged": "50/50"
+ },
+ "selection_rule": "max val top-1, then val macro F1, then fewer parameters",
+ "topology": "left-to-right (stay or advance one state), start in state 0",
+ "n_iter": 100,
+ "tol": 0.001,
+ "min_covar": 0.001,
+ "seed": 42
+}

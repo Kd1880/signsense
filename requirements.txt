@@ -1,0 +1,27 @@
+# SignSense - tested with Python 3.11.9 (Windows 11, CPU only).
+# mediapipe 0.10.14 needs Python 3.9-3.12; use 3.11 to match.
+#
+# The extra index gives the small CPU-only PyTorch build on Windows/Linux.
+# Pip still uses PyPI for everything else (and for torch on macOS if needed).
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# Core numerics / ML
+numpy==1.26.4                    # mediapipe 0.10.14 needs numpy 1.x
+pandas==3.0.6
+scipy==1.17.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+
+# Landmarks (mediapipe brings opencv-contrib-python, which provides cv2)
+mediapipe==0.10.14               # last version tested here that still ships mp.solutions.holistic
+opencv-contrib-python==4.11.0.86
+protobuf==4.25.9
+
+# Models
+torch==2.15.0
+hmmlearn==0.3.3
+
+# App
+streamlit==1.60.0
+starlette==0.52.1                # must stay <1: starlette 1.x made Streamlit 1.60 return HTTP 500 for all images
+pyttsx3==2.99                    # pulls in comtypes/pywin32 on Windows and pyobjc on macOS automatically

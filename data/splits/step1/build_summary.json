@@ -1,0 +1,107 @@
+{
+ "label_map": {
+  "bank": 0,
+  "biglarge": 1,
+  "bird": 2,
+  "black": 3,
+  "boy": 4,
+  "brother": 5,
+  "car": 6,
+  "cellphone": 7,
+  "court": 8,
+  "cow": 9,
+  "death": 10,
+  "dog": 11,
+  "dry": 12,
+  "election": 13,
+  "fall": 14,
+  "fan": 15,
+  "father": 16,
+  "girl": 17,
+  "good": 18,
+  "goodmorning": 19,
+  "happy": 20,
+  "hat": 21,
+  "hello": 22,
+  "hot": 23,
+  "house": 24,
+  "i": 25,
+  "it": 26,
+  "long": 27,
+  "loud": 28,
+  "monday": 29,
+  "new": 30,
+  "paint": 31,
+  "pen": 32,
+  "priest": 33,
+  "quiet": 34,
+  "red": 35,
+  "shoes": 36,
+  "short": 37,
+  "smalllittle": 38,
+  "storeorshop": 39,
+  "summer": 40,
+  "teacher": 41,
+  "thankyou": 42,
+  "time": 43,
+  "trainticket": 44,
+  "tshirt": 45,
+  "white": 46,
+  "window": 47,
+  "year": 48,
+  "youplural": 49
+ },
+ "seed": 42,
+ "val_frac": 0.1,
+ "signer_ids_available": false,
+ "split_note": "official INCLUDE-50 train/test; val carved from train (stratified). Clip-level split, possible signer overlap.",
+ "splits": {
+  "train": {
+   "clips_listed": 689,
+   "clips_kept": 689,
+   "dropped_no_shoulders": [],
+   "classes_present": 50,
+   "raw_frames_min_median_max": [
+    36,
+    60,
+    154
+   ],
+   "mean_nan_frac_left_hand_after_resample": 0.1399,
+   "mean_nan_frac_right_hand_after_resample": 0.2076,
+   "file": "train.npz"
+  },
+  "val": {
+   "clips_listed": 77,
+   "clips_kept": 77,
+   "dropped_no_shoulders": [],
+   "classes_present": 50,
+   "raw_frames_min_median_max": [
+    40,
+    60,
+    104
+   ],
+   "mean_nan_frac_left_hand_after_resample": 0.1385,
+   "mean_nan_frac_right_hand_after_resample": 0.1931,
+   "file": "val.npz"
+  },
+  "test": {
+   "clips_listed": 192,
+   "clips_kept": 192,
+   "dropped_no_shoulders": [],
+   "classes_present": 49,
+   "raw_frames_min_median_max": [
+    41,
+    60,
+    138
+   ],
+   "mean_nan_frac_left_hand_after_resample": 0.1493,
+   "mean_nan_frac_right_hand_after_resample": 0.2071,
+   "file": "test_nan.npz"
+  }
+ },
+ "identical_content_across_splits": {
+  "train-val": 0,
+  "train-test": 0,
+  "val-test": 0
+ }
+}

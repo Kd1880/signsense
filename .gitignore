@@ -1,0 +1,35 @@
+# --- Python / environments ---
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.log
+
+# --- Data that is large or can be regenerated ---
+# raw INCLUDE / OpenHands downloads and extracted pose files (~2 GB)
+data/raw/
+# processed landmark arrays (rebuilt by src/build_dataset.py)
+data/landmarks/
+*.npy
+*.npz
+# live-test recordings (landmarks) and live logs (test clips, FPS sessions, latency) of testers
+data/live_tests/
+results/live/
+
+# --- Streamlit: keep the theme, ignore everything else (secrets, caches) ---
+.streamlit/*
+!.streamlit/config.toml
+
+# --- OS / editor junk ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Kept on purpose (small, needed to run the app without retraining):
+#   results/models/bilstm_step1.pt, results/models/hmm_step2.pkl
+#   data/splits/step1/*  (label map, split lists, build summary)
+#   results/*.json, results/*.csv, results/figures/*.png, docs/screenshots/*.png
